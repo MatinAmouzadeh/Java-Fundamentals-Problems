@@ -1,5 +1,9 @@
 # تمرین‌های مقدماتی Java
 
+**[فارسی](#معرفی) · [English](#java-fundamentals-problems)**
+
+**مسیر تمرین‌ها / Browse exercises:** [مسئله‌های اصلی / Problem set](./problem-set/) · [تمرین‌های متفرقه / Miscellaneous exercises](./miscellaneous-exercises/)
+
 ## معرفی
 
 این ریپو شامل مجموعه‌ای از تمرین‌های مقدماتی برنامه‌نویسی با زبان **Java** است.
